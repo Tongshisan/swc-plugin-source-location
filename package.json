@@ -1,0 +1,16 @@
+{
+  "name": "swc-plugin-source-location",
+  "version": "1.0.0",
+  "description": "SWC 插件：在编译 JSX 时给原生 HTML 元素注入 `data-source` 属性，包含源码文件路径、行号、列号。",
+  "main": "index.js",
+  "scripts": {
+    "build": "cargo build --release --target wasm32-wasip1",
+    "test": "node test.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@swc/core": "^1.15.26"
+  }
+}

@@ -1,0 +1,24 @@
+[package]
+name = "swc-plugin-source-location"
+version = "0.1.0"
+edition = "2021"
+description = "SWC plugin that injects data-source attributes into JSX elements for source location tracking"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+swc_core = { version = "63", features = [
+    "ecma_plugin_transform",
+    "ecma_ast",
+    "ecma_visit",
+    "common",
+] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+lto = true
+opt-level = "s"
+strip = true
+codegen-units = 1
